@@ -1,3 +1,3 @@
 Welcome to the Apache wiki!
 
-[.htaccess]
+[.htaccess](https://github.com/daniel-qa/Apache/wiki/.htaccess)
