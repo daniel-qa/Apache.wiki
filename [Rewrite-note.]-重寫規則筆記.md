@@ -43,3 +43,28 @@ RewriteCond %{REQUEST_FILENAME} !-f
 # 將請求網址轉給 rewrite.php 這支檔案，至此結束，並連同 Query String 一併傳入。
 RewriteRule ^(.*)$ rewrite.php [L,QSA]
 ```
+
+* [.htaccess文件常见到[QSA][NC][L][R][F]的意思](https://www.cnblogs.com/lovebing/p/11459567.html)
+```
+NC : no case，不区分大小写，忽略大小写；
+
+L : last，表示已是最后一条规则，.htaccess文件解析将退出；
+
+R : redirect，重定向；
+
+F : forbidden，禁止访问。
+
+N : next(从头再来)
+
+NE : noescape (在输出中不对URI进行转义)
+
+NS : nosubreq (不对内部子请求进行处理)
+
+QSA : qsappend (追加查询字符串)
+
+ 
+
+T=MIME-type type (强制MIME类型)
+
+S=num skip (跳过后继规则)
+```
