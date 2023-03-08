@@ -1,6 +1,6 @@
 ### apache 啟動/網頁目錄
 
-*啟動
+* 啟動
 ```
 etc/init.d/httpd start  	# 啟動
 /etc/init.d/httpd stop   	# 停止
@@ -31,7 +31,7 @@ apache2.conf 是針對整個 Apache2 的設定檔， 一般來不用去改
 DocumentRoot /var/www/html
 ```
 
-*設定使用者，使用者群組
+* 設定使用者，使用者群組
 
 ```
 # These need to be set in /etc/apache2/envvars
