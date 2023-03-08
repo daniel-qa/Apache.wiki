@@ -5,7 +5,6 @@
 etc/init.d/httpd start  	# 啟動
 /etc/init.d/httpd stop   	# 停止
 /etc/init.d/httpd restart	# 重新啟動
-
 ```
 * 網頁目錄
 
