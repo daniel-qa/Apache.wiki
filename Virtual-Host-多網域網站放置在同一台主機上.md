@@ -8,7 +8,7 @@
 
 * 底下例子以上面綠底圖範例作說明 www.n.com 為第一個網站，a.n.com 為第二個增加的網站
 
-Step 1：修改 /etc/httpd/conf/httpd.conf
+* **Step 1：修改 /etc/httpd/conf/httpd.conf**
 ```
 NameVirtualHost *:80
 <VirtualHost *:80>
@@ -38,5 +38,5 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
-Step 2：重新啟動 httpd 測試
+* **Step 2：重新啟動 httpd 測試**
 sudo service httpd restart
