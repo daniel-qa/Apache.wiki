@@ -41,3 +41,17 @@ NameVirtualHost *:80
 * **Step 2：重新啟動 httpd 測試**
 
 sudo service httpd restart
+
+* **Step 3：更好的作法**
+
+在 /etc/httpd/conf/httpd.conf 裡增加專屬於 virtualhost 的設定檔，並且 include 近來
+
+```
+sudo vi /etc/httpd/conf/httpd.conf
+# Virtual hosts
+Include conf/extra/httpd-vhosts.conf
+```
+sudo vi /etc/httpd/conf/extra/httpd-vhosts.conf  預設可能沒有這個檔案，要自行增加
+
+然後把上面字體「藍色字」的設定部分，全部移動到這個檔案中，然後重新啟動就搞定了~~
+> sudo service httpd restart
