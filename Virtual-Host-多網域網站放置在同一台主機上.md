@@ -46,8 +46,8 @@ sudo service httpd restart
 
 在 /etc/httpd/conf/httpd.conf 裡增加專屬於 virtualhost 的設定檔，並且 include 近來
 
+> sudo vi /etc/httpd/conf/httpd.conf
 ```
-sudo vi /etc/httpd/conf/httpd.conf
 # Virtual hosts
 Include conf/extra/httpd-vhosts.conf
 ```
