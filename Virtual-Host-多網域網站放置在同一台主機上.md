@@ -3,4 +3,4 @@
 
 設定 VirtualHost 目的是使用同一個伺服器架設多個網站，當使用者以不同網域名稱連到該主機時， web server 會依據不同的目的網頁需求，回應不同的網頁內容。
 
-![](https://6.share.photo.xuite.net/tolarku/169871b/19660574/1152796157_o.jpg)
+![](https://github.com/daniel-qa/Apache/blob/main/PIC/vhost.png?raw=true)
