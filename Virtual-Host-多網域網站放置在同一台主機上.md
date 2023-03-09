@@ -39,4 +39,5 @@ NameVirtualHost *:80
 ```
 
 * **Step 2：重新啟動 httpd 測試**
+
 sudo service httpd restart
