@@ -40,7 +40,7 @@ NameVirtualHost *:80
 
 * **Step 2：重新啟動 httpd 測試**
 
-sudo service httpd restart
+> sudo service httpd restart
 
 * **Step 3：更好的作法**
 
