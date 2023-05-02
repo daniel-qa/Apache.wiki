@@ -1,4 +1,4 @@
-* Proxy
+### Proxy 說明
 
 假設今天某公司提供了三個web服務，分別是服務1、服務2、服務3，這間公司希望把這三個服務架在同一台伺服器上，但網頁的port只有80(或https的443)能對外啊，有沒有辦法先讓請求統一發至port 80或443後再轉發給對應服務的port呢？有的，這就是反向代理(reverse proxy)的概念。
 
@@ -8,7 +8,7 @@
 
 我們先在伺服器架一個反向代理的服務在port 80上(本篇以Apache為例)，然後設定轉發規則將往後收到的請求根據這個規則轉發至對應的服務。對應的服務處理完後再丟還給反向代理，反向代理再將結果回傳給使用者，完成一次循環。
 
-* Apache設定說明
+### Apache設定說明
 
 概念在上面講完了，現在來講講怎麼設定Apache吧。首先啟用Apache的proxy跟proxy_http模組。
 
@@ -36,7 +36,8 @@ sudo a2enmod proxy_http
 </VirtualHost>
 ```
 
-將ProxyPreserveHost設定為On的用意是在當請求被Apache的反向代理轉發給內部對應的服務時，不要去更動原本瀏覽器寫在請求表頭的Host欄位，Apache請原封不動的轉發。
-ProxyPass這項後面接要轉發的目的地。假設我有個Node.js寫的web app掛在同一台機器的port 3000上，那我後面就填http://localhost:3000/。
+* 將ProxyPreserveHost設定為On的用意是在當請求被Apache的反向代理轉發給內部對應的服務時，不要去更動原本瀏覽器寫在請求表頭的Host欄位，Apache請原封不動的轉發。
 
-至於ProxyPassReverse又是什麼呢？假設今天我的服務產生了一個302 Redirect的回傳：
+* ProxyPass這項後面接要轉發的目的地。假設我有個Node.js寫的web app掛在同一台機器的port 3000上，那我後面就填http://localhost:3000/。
+
+* 至於ProxyPassReverse又是什麼呢？假設今天我的服務產生了一個302 Redirect的回傳：
