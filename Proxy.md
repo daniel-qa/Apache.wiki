@@ -35,3 +35,8 @@ sudo a2enmod proxy_http
 
 </VirtualHost>
 ```
+
+將ProxyPreserveHost設定為On的用意是在當請求被Apache的反向代理轉發給內部對應的服務時，不要去更動原本瀏覽器寫在請求表頭的Host欄位，Apache請原封不動的轉發。
+ProxyPass這項後面接要轉發的目的地。假設我有個Node.js寫的web app掛在同一台機器的port 3000上，那我後面就填http://localhost:3000/。
+
+至於ProxyPassReverse又是什麼呢？假設今天我的服務產生了一個302 Redirect的回傳：
