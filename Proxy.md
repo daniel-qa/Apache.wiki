@@ -49,4 +49,4 @@ Location: http://localhost:3000/new/place/
 
 反向代理收到這個回傳後不應該原封不動把這個服務產生的回傳直接送回給使用者嘛，因為主機位址是內部使用的localhost:3000對使用者來說是無意義的。
 
-這時如果有設定 ProxyPassReverse 的話，反向代理就會幫我們把 localhost:3000 替換成原本使用者發來反向代理時的主機位址。這就是 ProxyPassReverse 的功能。
+這時如果有**設定 ProxyPassReverse 的話，反向代理就會幫我們把 localhost:3000 替換成原本使用者發來反向代理時的主機位址。這就是 ProxyPassReverse 的功能。**
