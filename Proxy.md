@@ -17,3 +17,21 @@ sudo a2enmod proxy
 sudo a2enmod proxy_http
 
 改/etc/apache2/sites-enabled/裡面的.conf加入以下幾行：
+
+```
+<VirtualHost *:80>
+
+        ProxyPreserveHost On
+
+        <Proxy *>
+                Order deny,allow
+                Allow from all
+        </Proxy>
+
+        <Location />
+                ProxyPass http://localhost:3000/
+                ProxyPassReverse http://localhost:3000/
+        </Location>
+
+</VirtualHost>
+```
