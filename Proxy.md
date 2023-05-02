@@ -46,3 +46,7 @@ sudo a2enmod proxy_http
 HTTP/1.1 302 Found
 Location: http://localhost:3000/new/place/
 ```
+
+反向代理收到這個回傳後不應該原封不動把這個服務產生的回傳直接送回給使用者嘛，因為主機位址是內部使用的localhost:3000對使用者來說是無意義的。
+
+這時如果有設定ProxyPassReverse的話，反向代理就會幫我們把localhost:3000替換成原本使用者發來反向代理時的主機位址。這就是ProxyPassReverse的功能。
