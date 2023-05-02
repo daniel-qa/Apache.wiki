@@ -7,3 +7,13 @@
 (反向代理示意圖)
 
 我們先在伺服器架一個反向代理的服務在port 80上(本篇以Apache為例)，然後設定轉發規則將往後收到的請求根據這個規則轉發至對應的服務。對應的服務處理完後再丟還給反向代理，反向代理再將結果回傳給使用者，完成一次循環。
+
+* Apache設定說明
+
+概念在上面講完了，現在來講講怎麼設定Apache吧。首先啟用Apache的proxy跟proxy_http模組。
+
+sudo a2enmod proxy
+
+sudo a2enmod proxy_http
+
+改/etc/apache2/sites-enabled/裡面的.conf加入以下幾行：
