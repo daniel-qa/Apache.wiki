@@ -13,4 +13,4 @@
 
   * [ServerAlias](https://github.com/daniel-qa/Apache/wiki/ServerAlias)
 
-  * [Proxy]()
+  * [Proxy](https://github.com/daniel-qa/Apache/wiki/Proxy)
