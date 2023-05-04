@@ -21,6 +21,22 @@ Allow from internal.example.com
 ```
 其實要開啓 forward proxy 的方式就只是把 ProxyRequests 開起而已，再加上權限設定，這裡是設定只有 internal.example.com 可以使用 proxy 功能。ProxyVia 則是開啓 Via 表頭功能，讓所有的 request 與 reply 都加上 Via 表頭。
 
+* **Reverse Proxy**
+
+reverse proxy 以使用者的角度來看，就跟一般的網頁伺服器沒有兩樣，使用者在使用時不需要任何設定，使用者把 reverse proxy 當作一般的網頁伺服器，依照一般正常的程序向 reverse proxy 送出 request，而 reverse proxy 會自己決定向哪一台原始伺服器抓取資料，最後再將抓取到的資料轉送回給使用者，對於使用者而言，reverse proxy 就好像一台普通的網頁伺服器一樣。
+
+reverse proxy 可以讓使用者使用躲在防火牆背後的伺服器，或是用於好幾台伺服器之間的負載平衡，另外也可以讓好幾台伺服器組合成一個單一的 URL 空間。
+
+若要啓動 Apache 的 reverse proxy 功能，可以使用 ProxyPass 語法，或是使用 RewriteRule 語法的 [p] 旗標。
+
+在使用 reverse proxy 時，不需要開啟 ProxyRequests 功能，這個功能若是不小心開啟，會有安全上的問題！所以要注意。
+
+看個最簡單的 reverse proxy 範例：
+```
+ProxyPass /foo http://foo.example.com/bar
+ProxyPassReverse /foo http://foo.example.com/bar
+```
+這樣 reverse proxy 收到 /foo 的 request，就會去抓取 http://foo.example.com/bar，再送回給使用者。
 
 ***
 
