@@ -1,7 +1,13 @@
 ## [Apache 設定 Proxy 功能](https://blog.gtwang.org/web-development/apache-proxy/)
 
 * [sslproxyengine](https://httpd.apache.org/docs/2.4/mod/mod_ssl.html#sslproxyengine)
-
+```
+Example
+<VirtualHost _default_:443>
+    SSLProxyEngine on
+    #...
+</VirtualHost>
+```
 * **Forward Proxy** 
 
 所謂的 forward 模式其實就是提供一般熟知的 proxy 功能，forward proxy 是一個仲介伺服器，在使用者（client）要與原始伺服器（origin server）互相傳遞資料時，它就夾在使用者端與原始伺服器之間幫忙遞送資料，當使用者要抓取原始伺服器的資料時，就送一個 request 至 forward proxy，並註明要原始伺服器的資料，這樣 forward proxy 就會幫忙抓取原始伺服器上的資料後，再傳回給使用者，而這種情況使用者必須自行設定好要使用的 forward proxy。
