@@ -22,6 +22,7 @@ Allow from internal.example.com
 其實要開啓 forward proxy 的方式就只是把 ProxyRequests 開起而已，再加上權限設定，這裡是設定只有 internal.example.com 可以使用 proxy 功能。ProxyVia 則是開啓 Via 表頭功能，讓所有的 request 與 reply 都加上 Via 表頭。
 
 
+***
 
 ## Proxy 說明
 
