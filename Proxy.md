@@ -1,3 +1,28 @@
+[Apache 設定 Proxy 功能](https://blog.gtwang.org/web-development/apache-proxy/)
+
+* Forward Proxy 
+
+所謂的 forward 模式其實就是提供一般熟知的 proxy 功能，forward proxy 是一個仲介伺服器，在使用者（client）要與原始伺服器（origin server）互相傳遞資料時，它就夾在使用者端與原始伺服器之間幫忙遞送資料，當使用者要抓取原始伺服器的資料時，就送一個 request 至 forward proxy，並註明要原始伺服器的資料，這樣 forward proxy 就會幫忙抓取原始伺服器上的資料後，再傳回給使用者，而這種情況使用者必須自行設定好要使用的 forward proxy。
+
+forward proxy 通常用在封鎖在區域網路的使用者，透過 forward proxy 統一管制使用者所瀏覽的網站，或藉由 cache 功能，減低網路的流量負載。
+
+在 Apache 中若是要啟動 forward proxy 功能，可使用 ProxyRequests 語法，但由於 forward proxy 功能可以讓使用者自己決定瀏覽的網站，所以在開啓這個功能時，也要同時做好相關的安全性設定，只讓有經過認證的使用者使用。
+
+看個最簡單的 forward proxy 範例：
+```
+ProxyRequests On
+ProxyVia On
+
+<Proxy *>
+Order deny,allow
+Deny from all
+Allow from internal.example.com
+</Proxy>
+```
+其實要開啓 forward proxy 的方式就只是把 ProxyRequests 開起而已，再加上權限設定，這裡是設定只有 internal.example.com 可以使用 proxy 功能。ProxyVia 則是開啓 Via 表頭功能，讓所有的 request 與 reply 都加上 Via 表頭。
+
+
+
 ### Proxy 說明
 
 假設今天某公司提供了三個web服務，分別是服務1、服務2、服務3，這間公司希望把這三個服務架在同一台伺服器上，但網頁的port只有80(或https的443)能對外啊，有沒有辦法先讓請求統一發至port 80或443後再轉發給對應服務的port呢？有的，這就是反向代理(reverse proxy)的概念。
