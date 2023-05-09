@@ -11,3 +11,15 @@ ex:
 ```
 ErrorLog "/var/log/httpd/error_log"
 ```
+
+```
+ErrorLog  /var/log/httpd/error_log
+
+```
+
+* 自定格式
+```
+CustomLog "|/usr/sbin/rotatelogs /etc/httpd/logs/site1/access_log.%Y-%m-%d 86400" common
+ErrorLog  "|/usr/sbin/rotatelogs /etc/httpd/logs/site1/error_log.%Y-%m-%d 86400"
+```
+
