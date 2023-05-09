@@ -26,7 +26,7 @@ apache2.conf 是針對整個 Apache2 的設定檔， 一般來不用去改
 
 在 sites-available 資料夾的設定檔有用 a2ensite 指令啟用過的虛擬主機，就會被在 sites-enabled 資料夾來建立一個連回到 sites-available 資料夾設定檔的連結，來讓 Apache 知道那些設定檔有啟用了哩 ! 
 
-*網頁位置 
+* 網頁位置 
 ```
 DocumentRoot /var/www/html
 ```
