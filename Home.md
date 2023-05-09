@@ -1,4 +1,4 @@
-https://httpd.apache.org/docs/2.4/
+https://httpd.apache.org/docs/2.4/zh-cn/
 
 ### [Apache 設定](https://github.com/daniel-qa/Apache/wiki/Apache-%E8%A8%AD%E5%AE%9A)
 
