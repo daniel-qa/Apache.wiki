@@ -23,24 +23,24 @@ Alias "/image" "/ftp/pub/image"
 ```
 <Virtualhost *:80>
 
-ServerName wp.johnsonlu.org
-DocumentRoot /var/www/test
-
-Alias /doc/ /var/www/test/doc/
-<Directory "/usr/share/doc/">
-
-    #Options可以透過+號或-號來控制目錄權限，例如關閉Index目錄
-    #FollowSymLinks是允許連到DocumentRoot以外的其他目錄、MultiViews是多國語言支援
-
-    Options -Indexes FollowSymLinks MultiViews
-    AllowOverride None    
-    Order Deny,Allow
-    Deny from all
-    
-</Directory>
-
-#Log
-ErrorLog /var/log/error_log
+  ServerName wp.johnsonlu.org
+  DocumentRoot /var/www/test
+  
+  Alias /doc/ /var/www/test/doc/
+  <Directory "/usr/share/doc/">
+  
+      #Options可以透過+號或-號來控制目錄權限，例如關閉Index目錄
+      #FollowSymLinks是允許連到DocumentRoot以外的其他目錄、MultiViews是多國語言支援
+  
+      Options -Indexes FollowSymLinks MultiViews
+      AllowOverride None    
+      Order Deny,Allow
+      Deny from all
+      
+  </Directory>
+  
+  #Log
+  ErrorLog /var/log/error_log
 
 </Virtualhost>
 ```
