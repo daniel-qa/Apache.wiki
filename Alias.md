@@ -21,7 +21,6 @@ Alias "/image" "/ftp/pub/image"
 
 * 兩個網站，有相同的 alias 的設定方式
 ```
-
 <Virtualhost *:80>
 
 ServerName wp.johnsonlu.org
