@@ -17,6 +17,8 @@
 
   * [Proxy](https://github.com/daniel-qa/Apache/wiki/Proxy)
 
+  * [VirtualHost _default]()
+
 ### 問題排除
 
 * **[warn] _default_ VirtualHost overlap on port 80, the first has precedence**
