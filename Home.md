@@ -31,4 +31,4 @@ https://httpd.apache.org/docs/2.4/zh-cn/
 這樣子，再重啟apache就能解決問題了。。
 ```
 
-* [系統災難還原]()
+* [系統災難還原](https://github.com/daniel-qa/Apache/wiki/%E7%B3%BB%E7%B5%B1%E7%81%BD%E9%9B%A3%E9%82%84%E5%8E%9F)
