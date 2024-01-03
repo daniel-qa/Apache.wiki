@@ -9,7 +9,7 @@ Example
     #...
 </VirtualHost>
 ```
-> 這樣可以訪問  http://118.31.3.137:9480/ies3
+> 這樣可以訪問  http://118.31.3.137:9480/ies3  (proxy 指定https port 為 9480)
 
 * **Forward Proxy** 
 
